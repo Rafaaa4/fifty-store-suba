@@ -1,0 +1,1 @@
+const n="fifty-store-recent-products-v1";function s(){try{const e=localStorage.getItem(n);if(!e)return[];const t=JSON.parse(e);return Array.isArray(t)?t.filter(r=>typeof r=="number").slice(0,8):[]}catch{return[]}}function a(e){const t=s().filter(c=>c!==e),r=[e,...t].slice(0,8);localStorage.setItem(n,JSON.stringify(r))}export{a,s as r};
